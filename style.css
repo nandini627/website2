@@ -1,0 +1,1153 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.container {
+  width: 100%;
+  height: 90vh;
+  background-color: black;
+  font-family: sans-serif;
+  background-image: url(moon.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+
+.animation {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* box-sizing: content-box; */
+
+}
+
+.nav {
+  background-color: white;
+  height: 79px;
+  width: 100%;
+  background-color: rgb(8, 8, 8);
+  display: flex;
+
+
+}
+
+.navtxt {
+  font-size: 30px;
+  color: white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-top: 30px;
+  margin-left: 50px;
+}
+
+.navtxt img {
+  height: 40px;
+  width: 40px;
+  color: white;
+
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropdown button */
+.dropbtn {
+  background-color: #333;
+  color: white;
+  padding: 14px 16px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 27px;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #0b0b0b;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+
+}
+
+/* Links inside dropdown */
+.dropdown-content a {
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Change color on hover */
+.dropdown-content a:hover {
+  /* background-color: rgb(52, 50, 50); */
+  border-bottom: 1px dotted white;
+}
+
+/* Show the dropdown when hovering */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Change button color when dropdown is open */
+.dropdown:hover .dropbtn {
+  background-color: #2e2c2c;
+
+}
+
+.dropbtn:hover {
+  border: 4px solid rgb(17, 17, 243);
+}
+
+.nasalogo img {
+  height: 120px;
+  width: 120px;
+  border-radius: 100%;
+  background-color: black;
+
+}
+
+.nasalogo {
+  height: 100px;
+  width: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+input {
+  height: 39px;
+  width: 200px;
+  background-color: black;
+  color: white;
+  margin-top: 29px;
+  margin-left: 20px;
+}
+
+.dropdown2 {
+  position: relative;
+  display: inline-block;
+}
+
+.ddbtn1 {
+  background-color: #292828;
+  color: white;
+  padding: 14px 16px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 27px;
+  ;
+}
+
+.contenthidden {
+
+  display: none;
+  position: absolute;
+  background-color: #0b0b0b;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.contenthidden a {
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.contenthidden a:hover {
+  border-bottom: 2px dotted white;
+  border: 2px solid blue;
+
+}
+
+.dropdown2:hover .contenthidden {
+  display: block;
+}
+
+.dropdown2:hover .ddbtn1 {
+  background-color: #2e2c2c;
+  border: 4px solid blue;
+
+}
+
+.dropdown3 {
+  position: relative;
+  display: inline-block;
+}
+
+.btn3 {
+  background-color: #292828;
+  color: white;
+  padding: 14px 16px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 27px;
+}
+
+.content3 {
+  display: none;
+  position: absolute;
+  background-color: #0b0b0b;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.content3 a {
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.btn2 {
+  background-color: #292828;
+  color: white;
+  padding: 14px 16px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 27px;
+  margin-left: 30px;
+
+}
+
+.content3 a:hover {
+  border-bottom: 2px dotted white;
+}
+
+.dropdown3:hover .content3 {
+  display: block;
+}
+
+.dropdown3:hover .btn2 {
+  background-color: #2e2c2c;
+  border: 4px solid blue;
+
+}
+
+.link {
+  display: flex;
+  text-decoration: none;
+
+}
+
+.link a p:hover {
+  background-color: red;
+}
+
+.link a {
+  text-decoration: none;
+  color: aliceblue;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  margin-top: 40px;
+  margin-left: 20px;
+
+}
+
+.link p {
+  height: 22px;
+  width: 40px;
+  border: 2px solid red;
+  color: white;
+  font-size: 15px;
+  margin-top: 40px;
+  margin-left: 5px;
+}
+
+.textbox {
+  height: 300px;
+  width: 400px;
+  color: white;
+  font-family: sans-serif;
+  margin-left: 60px;
+  margin-top: 60px;
+
+}
+
+.textbox p {
+  /* font-weight: 520px; */
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+.textbox h1 {
+  font-size: 50px;
+}
+
+.redbox {
+  height: 39px;
+  width: 232px;
+  background-color: red;
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+  margin-left: 70px;
+  /* text-align: justify; */
+}
+
+.redbox h2 {
+  font-size: 27px;
+}
+.redbox h2 a{
+  text-decoration: none;
+  color: white;
+  text-align: center;
+}
+.redbox:hover{
+  opacity: 0.5;
+}
+
+.bottumcontent {
+  color: white;
+  display: flex;
+  /* text-align: center; */
+  margin-left: 50px;
+  margin-top: 100px;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  font-size: 23px;
+}
+
+.b1 {
+  height: 20px;
+  width: 270px;
+  text-align: center;
+}
+
+.b2 {
+  height: 20px;
+  width: 270px;
+  text-align: center;
+}
+
+.b3 {
+
+  height: 20px;
+  width: 290px;
+  text-align: center;
+}
+
+.b1 img {
+  height: 22px;
+  width: 22px;
+  display: inline;
+  margin-top: 3px;
+  margin-left: 5px;
+
+
+
+}
+
+.b2 img {
+  height: 22px;
+  width: 22px;
+  margin-top: 3px;
+  /* margin-left: 5px; */
+
+}
+
+.b3 img {
+  height: 22px;
+  width: 22px;
+
+}
+
+.sfont {
+  height: 20px;
+  width: 250px;
+  font-size: 13px;
+  border-top: rgb(148, 92, 92);
+}
+
+.bottumcontent p {
+  display: inline;
+}
+.bottumcontent p a{
+  text-decoration: none;
+  color: white;
+}
+
+.bottumcontent p:hover{
+ opacity: 0.5;
+}
+/* second part of this page */
+/* ************************ */
+
+.container2 h1 {
+  font-size: 50px;
+  margin-left: 20px;
+  font-family: sans-serif;
+}
+
+.container2 p {
+  margin-left: 20px;
+  font-size: 28px;
+}
+.container2 p a{
+  text-decoration: none;
+  color: #0b0b0b;
+}
+.container2 p:hover {
+  opacity: 0.6;
+}
+.container2 img {
+  height: 20px;
+  margin-left: 8px;
+  margin-top: 30px;
+}
+
+.div1 {
+  height: 450px;
+  width: 700px;
+  background-color: #0b0b0b;
+  color: white;
+  background-image: url(https://assets.science.nasa.gov/dynamicimage/assets/science/astro/exo-explore/exoplanet-artists-concepts/WISPIT%202%20b%20Wide%20Final.png?w=3840&h=2160&fit=clip&crop=faces%2Cfocalpoint);
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-left: 30px;
+
+}
+
+.div2 {
+  height: 450px;
+  width: 350px;
+  background-color: #0b0b0b;
+  color: white;
+  background-image: url(https://www.nasa.gov/wp-content/uploads/2025/09/jsc2023e006587.jpg?resize=2000,1600);
+  background-repeat: no-repeat;
+  background-size: cover;
+
+}
+
+/* to align text bottum ".setup::before" */
+.setup {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  position: relative;
+}
+
+.div3 {
+  height: 215px;
+  width: 350px;
+  background-color: #0b0b0b;
+  color: white;
+  background-image: url(https://images-assets.nasa.gov/image/iss073e0813519/iss073e0813519~large.jpg?w=600&h=400&fit=crop&crop=faces%2Cfocalpoint);
+  background-repeat: no-repeat;
+  background-size: cover;
+
+
+}
+
+.div4 {
+  margin-top: 20px;
+  height: 215px;
+  width: 350px;
+  background-color: #0b0b0b;
+  color: white;
+  background-image: url(https://www.nasa.gov/wp-content/uploads/2025/09/iac2.jpg?resize=600,401);
+  background-repeat: no-repeat;
+  background-size: cover;
+  box-shadow: #333;
+}
+
+.mdiv {
+  display: block;
+  gap: 10px;
+}
+
+.innertxt p {
+  font-size: 25px;
+  font-family: sans-serif;
+
+}
+
+.innertxt1 p {
+  font-size: 25px;
+  font-family: sans-serif;
+}
+
+/* Each image box should allow overlay positioning */
+.div1,
+.div2,
+.div3,
+.div4 {
+  position: relative;
+  overflow: hidden;
+  /* hides overlay edges */
+  color: white;
+}
+.div1 a,.div2 a,.div3 a,.div4 a{
+   position: absolute;
+  inset: 0;
+  z-index: 10;
+}
+
+/* Add the dark gradient overlay to each */
+.div1::before,
+.div2::before,
+.div3::before,
+.div4::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.9), transparent, rgba(0, 0, 0, 0.9));
+  z-index: 0;
+}
+
+/* Keep text/content above the overlay */
+.div1 *,
+.div2 *,
+.div3 *,
+.div4 * {
+  position: relative;
+  z-index: 1;
+}
+
+.div1,
+.div2,
+.div3,
+.div4 {
+  display: flex;
+  align-items: flex-end;
+  /* moves text to bottom */
+  justify-content: flex-start;
+  /* text starts from left */
+  padding: 8px;
+  /* spacing from edges */
+  box-sizing: border-box;
+  color: white;
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+.stx {
+  font-size: 12px;
+  letter-spacing: 4px;
+  margin-left: 20px;
+}
+
+.stx1 {
+  font-size: 13px;
+  color: #5a5656;
+  letter-spacing: 4px;
+}
+
+.stex1 {
+  text-align: justify;
+}
+
+.divro1 {
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  background-image: url(https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2025/09/STScI-01K6196E18EPYF8RDEAQVA01Y3.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-top: 40px;
+  margin-left: 30px;
+  display: flex;
+}
+
+.container3 {
+  height: 185px;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+
+
+}
+
+.rotx {
+  width: auto;
+  margin-top: 40px;
+  text-align: start;
+
+}
+
+.divro2 {
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  background-image: url(https://assets.science.nasa.gov/dynamicimage/assets/science/missions/sunrise/sunrise-photo-and-illo.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-top: 40px;
+  margin-left: 30px;
+
+}
+
+.divro3 {
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  background-image: url(https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/LavaTubeMapping.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-top: 40px;
+  margin-left: 30px;
+
+}
+
+.divro4 {
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  background-image: url(https://www.nasa.gov/wp-content/uploads/2025/09/nisar-lead-image-sept-25-.jpg?resize=100,100);
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-top: 40px;
+  margin-left: 30px;
+  font-size: 14px;
+  font-weight: 600;
+
+
+}
+.divro1 a,.divro2 a,.divro3 a,.divro4 a{
+   position: absolute;
+  inset: 0;
+  z-index: 10;
+}
+
+.boldrotx p {
+
+  font-size: 15px;
+  height: 40px;
+  width: 200px;
+  font-weight: bold;
+  font-family: sans-serif
+}
+
+.Boldtx {
+  display: flex;
+  text-align: start;
+
+}
+
+/* container 4 */
+.container4 {
+  display: flex;
+
+}
+
+.imgcontain {
+  height: 1000px;
+  width: 1500px;
+  background-image: url(https://www.nasa.gov/wp-content/uploads/2025/09/54823150821-70200f75b2-o.jpg?resize=2000,1333);
+  background-repeat: no-repeat;
+  background-size: contain;
+  color: white;
+  position: relative;
+  overflow: hidden;
+
+
+}
+
+.imgcontain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 0;
+}
+
+.imgcontain * {
+  position: relative;
+  z-index: 2;
+}
+
+.imgcontain {
+
+  align-items: flex-end;
+  /* moves text to bottom */
+  justify-content: flex-start;
+  /* text starts from left */
+  padding: 8px;
+  /* spacing from edges */
+  box-sizing: border-box;
+  color: white;
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+.bigtx {
+  height: 350px;
+  width: 500px;
+  font-size: 70px;
+  font-family: sans-serif;
+  font-weight: 600;
+  margin-top: 290px;
+  margin-left: 100px;
+}
+
+.smalltx {
+  height: 150px;
+  width: 620px;
+  font-size: 20px;
+  font-family: sans-serif;
+  margin-left: 100px;
+}
+
+.lasttx {
+  height: 10px;
+  width: 100pxpx;
+  color: white;
+  margin-left: 100px;
+  margin-top: 30px;
+  font-size: 25px;
+  font-weight: 600;
+  display: flex;
+  
+}
+.lasttx a{
+  text-decoration: none;
+  color: white;
+}
+
+
+.lasttx img {
+  height: 21px;
+  margin-top: 5px;
+  margin-left: 8px;
+}
+.lasttx img:hover{
+  opacity: 0.5;
+}
+
+/* container6 text div */
+/* ******************* */
+.lasttx6 a{
+  text-decoration: none;
+  color: white;
+}
+.lasttx6:hover{
+  opacity: 0.7;
+}
+.lasttx6:hover{
+  opacity: 0.7;
+}
+
+
+/*  container5 */
+/* ************ */
+
+.container5 {
+  display: flex;
+  flex-direction: column;
+  /* makes items stack vertically */
+  align-items: flex-start;
+  padding: 80px 100px;
+  color: black;
+  font-family: sans-serif;
+}
+
+.txdiv {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.txdiv h1 {
+  font-size: 50px;
+  margin: 0 0 20px 0;
+}
+
+.txdiv p {
+  font-size: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.txdiv p::after {
+  border: 3px solid blue;
+}
+
+.txdiv img {
+  height: 22px;
+  width: 22px;
+}
+
+.discoversection {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+
+}
+
+/*  photo content */
+.photo1 {
+  background-image: url("https://images-assets.nasa.gov/image/iss063e053998/iss063e053998~large.jpg?w=600&h=400&fit=crop&crop=faces%2Cfocalpoint");
+}
+
+.photo2 {
+  background-image: url(https://www.nasa.gov/wp-content/uploads/2023/02/edu_srch_microsofts_hacking_stem.jpg);
+}
+
+.photo3 {
+  background-image: url(https://www.nasa.gov/wp-content/uploads/2023/01/53906743054-80f4972233-o.jpg?resize=600,400);
+}
+
+.photo4 {
+  background-image: url(https://www.nasa.gov/wp-content/uploads/2023/02/moon-mars.jpeg?resize=600,375);
+}
+
+
+.lasttx1 {
+  position: absolute;
+  bottom: 20px;
+  left: 25px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-weight: 600;
+  font-size: 23px;
+  z-index: 2;
+  /* ensures above overlay */
+}
+
+
+.lasttx1 img {
+  height: 22px;
+  margin-top: 5px;
+  margin-left: 5px;
+}
+
+
+/* ******** */
+/* to make whole photo cliable */
+.photo1 a,
+.photo2 a,
+.photo3 a,
+.photo4 a {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+}
+
+.photo1::before,
+.photo2::before,
+.photo3::before,
+.photo4::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  /* uniform darkness */
+  z-index: 1;
+  /* always below text */
+}
+
+.photo1,
+.photo2,
+.photo3,
+.photo4 {
+  height: 500px;
+  width: 350px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+  margin-left: 20px;
+}
+
+.container6 {
+  width: 100%;
+  height: 500px;
+  background-image: url(https://www.nasa.gov/wp-content/uploads/2023/01/webb-tarantula-neb.png?resize=2000,1561);
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background-color: #0b0b0b;
+  background-position: center;
+}
+
+.container6::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+}
+
+.container6 * {
+  position: relative;
+  z-index: 2;
+}
+/* ******* */
+/* text divs for container6 */
+.midtx {
+  height: 20px;
+  width: 420px;
+  display: block;
+  margin-bottom: 40px;
+  margin-left: 50px;
+  font-weight: 600;
+}
+
+.bigtx6 {
+  font-size: 47px;
+  font-weight: 750;
+  display: block;
+  margin-bottom: 25px;
+  margin-left: 50px;
+  width: 300px;
+}
+
+.smalltx6 {
+  margin-bottom: 40px;
+  margin-left: 50px;
+}
+
+.smalltx6 p {
+  display: inline;
+  border-bottom: 2px dotted white;
+  margin-bottom: 40px;
+
+}
+
+.smalltx6 a {
+  text-decoration: none;
+  color: white;
+}
+
+.lasttx6 img {
+  height: 22px;
+  margin-top: 5px;
+  margin-left: 5px;
+}
+
+.lasttx6 {
+  display: flex;
+  color: white;
+  font-weight: 600;
+  font-size: 22px;
+  align-items: flex-end;
+  margin-left: 45px;
+}
+
+/* container7 */
+/* ********** */
+
+
+.container7 h1 {
+  margin-left: 45px;
+  margin-top: 30px;
+}
+
+.packimg {
+  display: flex;
+  padding-top: 20px;
+  gap: 20px;
+  justify-content: center;
+}
+
+.p1 {
+  background-image: url(https://www.nasa.gov/wp-content/uploads/2022/10/stsci-01gfryyrtctmx197by86mbfcr9.png?resize=600,549);
+}
+
+.p2 {
+  background-image: url(https://www.nasa.gov/wp-content/uploads/2022/12/51476067951-e10dfb6875-o.jpg?resize=400,267);
+}
+
+.p3 {
+  background-image: url(https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001016/GSFC_20171208_Archive_e001016~large.jpg);
+}
+
+.p4 {
+  background-image: url(https://science.nasa.gov/wp-content/uploads/2023/06/solar-system-illustration-16x9-1.jpg);
+}
+
+.p1,
+.p2,
+.p3,
+.p4 {
+  height: 450px;
+  width: 300px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+
+}
+
+.p1::before,
+.p2::before,
+.p3::before,
+.photo4::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+.p1 a,.p2 a,.p3 a,.p4 a{
+   position: absolute;
+  inset: 0;
+  z-index: 10;
+}
+/* container7.1 content */
+/* ******************** */
+.packimg1{
+  display: flex;
+  padding-top: 20px;
+  gap: 20px;
+  justify-content: center;
+}
+
+.pho1{
+  background-image: url(https://science.nasa.gov/wp-content/uploads/2023/09/ngc5068-1-flat-final.jpg);
+}
+.pho2{
+ background-image: url(https://science.nasa.gov/wp-content/uploads/2023/04/hubble_faq_image-jpg.webp);
+}
+.pho3{
+  background-image: url(https://www.nasa.gov/wp-content/uploads/2024/01/p23-168-087.jpg?resize=600,400);
+}
+.pho4{background-image: url(https://www.nasa.gov/wp-content/uploads/2022/12/nasa_technology1.png?resize=600,396);
+}
+.pho1,.pho2,.pho3,.pho4{
+ height: 450px;
+  width: 300px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+.pho1::before,.pho2::before,.pho3::before,.pho4::before{
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+.pho1 a,.pho2 a,.pho3 a,.pho4 a{
+   position: absolute;
+  inset: 0;
+  z-index: 10;
+}
+
+/* container8 */
+/* ********** */
+.container8{
+  height: 600px;
+  width: 100%;
+  background-color: #0b0b0b;
+  margin-top: 50px;
+  color: white;
+}
+.nasalogofoot img{
+  height: 120px;
+  width: 120px;
+}
+.d1{
+  height: 70px;
+  width: 400px;}
+.d1 h3{
+  margin-left: 40px;
+}
+  
+.lightx{
+  color: #c5c2c2;
+   margin-left: 40px;
+  
+}
+.midtx1{
+margin-left: 40px;
+}
+.linktx img{
+  height: 20px;
+  width: 20px;
+  margin-top: 5px;
+  margin-left: 5px;
+}
+.linktx{
+  font-size: 20px;
+  font-weight: 700;
+  margin-left: 40px;
+  margin-top: 10px;
+}
+.nasalogofoot{
+  display: flex;
+}
+.d2{
+height: 250px;
+  width: 250px;
+  color: white;
+}
+.div8content{
+  display: flex;
+  /* justify-content: space-around; */
+   /* or space-between */
+  align-items: flex-start;
+  gap: 20px; 
+}
+.dropdown-content1 a{
+  color: white;
+  text-decoration: none;
+ margin-top: 10px;
+}
+.dropdown-content1{
+  height: 70px;
+  width: 140px;
+  display: flex;
+  flex-direction: column;
+}
+.dropdown-content1 a:hover{
+  
+  border-bottom: 2px dotted white;
+}
+.d3 p{
+  font-size: 18px;
+  font-weight: bold;
+  color: #504e4e;
+}
+.linktx a{
+  text-decoration: none;
+  color: white;
+}
+.linktx a:hover{
+  opacity: 0.6;
+}
+.d3{
+  height: 250px;
+  width: 250px;
+  color: white;
+}
+.d3 img{
+  height: 30px;
+  width: 30px;
+}
+imglink
