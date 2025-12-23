@@ -1,7 +1,15 @@
-body {
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+
+body,html {
   margin: 0;
   padding: 0;
   font-family: sans-serif;
+  overflow-x: hidden;
 }
 
 .container {
@@ -13,7 +21,6 @@ body {
   background-repeat: no-repeat;
   background-position: center;
 }
-
 
 .animation {
 
@@ -30,8 +37,19 @@ body {
   width: 100%;
   background-color: rgb(8, 8, 8);
   display: flex;
+  justify-content: center;
+  justify-content: space-between;
+  align-items: center;
 
+}
 
+.nav .hemberg img {
+  height: 50px;
+  width: 50px;
+  display: flex;
+  justify-self: center;
+  align-self: center;
+  display: none;
 }
 
 .navtxt {
@@ -112,6 +130,7 @@ body {
   width: 120px;
   border-radius: 100%;
   background-color: black;
+  margin-left: 20px;
 
 }
 
@@ -130,6 +149,14 @@ input {
   color: white;
   margin-top: 29px;
   margin-left: 20px;
+}
+
+/* search-img */
+
+.search-img img {
+  height: 60px;
+  width: 60px;
+  display: none;
 }
 
 .dropdown2 {
@@ -227,7 +254,7 @@ input {
   cursor: pointer;
   font-weight: 600;
   margin-top: 27px;
-  margin-left: 30px;
+  margin-left: 10px;
 
 }
 
@@ -310,12 +337,14 @@ input {
 .redbox h2 {
   font-size: 27px;
 }
-.redbox h2 a{
+
+.redbox h2 a {
   text-decoration: none;
   color: white;
   text-align: center;
 }
-.redbox:hover{
+
+.redbox:hover {
   opacity: 0.5;
 }
 
@@ -385,14 +414,16 @@ input {
 .bottumcontent p {
   display: inline;
 }
-.bottumcontent p a{
+
+.bottumcontent p a {
   text-decoration: none;
   color: white;
 }
 
-.bottumcontent p:hover{
- opacity: 0.5;
+.bottumcontent p:hover {
+  opacity: 0.5;
 }
+
 /* second part of this page */
 /* ************************ */
 
@@ -406,13 +437,16 @@ input {
   margin-left: 20px;
   font-size: 28px;
 }
-.container2 p a{
+
+.container2 p a {
   text-decoration: none;
   color: #0b0b0b;
 }
+
 .container2 p:hover {
   opacity: 0.6;
 }
+
 .container2 img {
   height: 20px;
   margin-left: 8px;
@@ -421,14 +455,15 @@ input {
 
 .div1 {
   height: 450px;
-  width: 700px;
+  width: 600px;
   background-color: #0b0b0b;
   color: white;
   background-image: url(https://assets.science.nasa.gov/dynamicimage/assets/science/astro/exo-explore/exoplanet-artists-concepts/WISPIT%202%20b%20Wide%20Final.png?w=3840&h=2160&fit=clip&crop=faces%2Cfocalpoint);
   background-size: cover;
   background-repeat: no-repeat;
   margin-left: 30px;
-
+  grid-column: 1/2;
+  grid-row: 1/3;
 }
 
 .div2 {
@@ -439,15 +474,20 @@ input {
   background-image: url(https://www.nasa.gov/wp-content/uploads/2025/09/jsc2023e006587.jpg?resize=2000,1600);
   background-repeat: no-repeat;
   background-size: cover;
+  grid-column: 2/3;
+  grid-row: 1/3;
 
 }
 
 /* to align text bottum ".setup::before" */
 .setup {
-  display: flex;
+  display: grid;
+  grid-template-columns: 38% 21% 40%;
+  grid-template-rows: 340px 340px ;
   gap: 20px;
   justify-content: center;
   position: relative;
+  
 }
 
 .div3 {
@@ -458,6 +498,8 @@ input {
   background-image: url(https://images-assets.nasa.gov/image/iss073e0813519/iss073e0813519~large.jpg?w=600&h=400&fit=crop&crop=faces%2Cfocalpoint);
   background-repeat: no-repeat;
   background-size: cover;
+  grid-column: 3/4;
+  grid-row: 1/2;
 
 
 }
@@ -472,6 +514,9 @@ input {
   background-repeat: no-repeat;
   background-size: cover;
   box-shadow: #333;
+  grid-column: 3/4;
+  grid-row: 2/3;
+
 }
 
 .mdiv {
@@ -500,8 +545,12 @@ input {
   /* hides overlay edges */
   color: white;
 }
-.div1 a,.div2 a,.div3 a,.div4 a{
-   position: absolute;
+
+.div1 a,
+.div2 a,
+.div3 a,
+.div4 a {
+  position: absolute;
   inset: 0;
   z-index: 10;
 }
@@ -626,8 +675,12 @@ input {
 
 
 }
-.divro1 a,.divro2 a,.divro3 a,.divro4 a{
-   position: absolute;
+
+.divro1 a,
+.divro2 a,
+.divro3 a,
+.divro4 a {
+  position: absolute;
   inset: 0;
   z-index: 10;
 }
@@ -654,15 +707,14 @@ input {
 }
 
 .imgcontain {
-  height: 1000px;
-  width: 1500px;
+  height: auto;
+  width: 100%;
   background-image: url(https://www.nasa.gov/wp-content/uploads/2025/09/54823150821-70200f75b2-o.jpg?resize=2000,1333);
   background-repeat: no-repeat;
-  background-size: contain;
+  background-size: cover;
   color: white;
   position: relative;
   overflow: hidden;
-
 
 }
 
@@ -720,9 +772,10 @@ input {
   font-size: 25px;
   font-weight: 600;
   display: flex;
-  
+
 }
-.lasttx a{
+
+.lasttx a {
   text-decoration: none;
   color: white;
 }
@@ -733,20 +786,23 @@ input {
   margin-top: 5px;
   margin-left: 8px;
 }
-.lasttx img:hover{
+
+.lasttx img:hover {
   opacity: 0.5;
 }
 
 /* container6 text div */
 /* ******************* */
-.lasttx6 a{
+.lasttx6 a {
   text-decoration: none;
   color: white;
 }
-.lasttx6:hover{
+
+.lasttx6:hover {
   opacity: 0.7;
 }
-.lasttx6:hover{
+
+.lasttx6:hover {
   opacity: 0.7;
 }
 
@@ -795,7 +851,8 @@ input {
 .discoversection {
   width: 100%;
   display: flex;
-  justify-content: flex-start;
+ 
+  /* justify-content: flex-start; */
 
 }
 
@@ -904,6 +961,7 @@ input {
   position: relative;
   z-index: 2;
 }
+
 /* ******* */
 /* text divs for container6 */
 .midtx {
@@ -1012,33 +1070,46 @@ input {
   inset: 0;
   background: rgba(0, 0, 0, 0.3);
 }
-.p1 a,.p2 a,.p3 a,.p4 a{
-   position: absolute;
+
+.p1 a,
+.p2 a,
+.p3 a,
+.p4 a {
+  position: absolute;
   inset: 0;
   z-index: 10;
 }
+
 /* container7.1 content */
 /* ******************** */
-.packimg1{
+.packimg1 {
   display: flex;
   padding-top: 20px;
   gap: 20px;
   justify-content: center;
 }
 
-.pho1{
+.pho1 {
   background-image: url(https://science.nasa.gov/wp-content/uploads/2023/09/ngc5068-1-flat-final.jpg);
 }
-.pho2{
- background-image: url(https://science.nasa.gov/wp-content/uploads/2023/04/hubble_faq_image-jpg.webp);
+
+.pho2 {
+  background-image: url(https://science.nasa.gov/wp-content/uploads/2023/04/hubble_faq_image-jpg.webp);
 }
-.pho3{
+
+.pho3 {
   background-image: url(https://www.nasa.gov/wp-content/uploads/2024/01/p23-168-087.jpg?resize=600,400);
 }
-.pho4{background-image: url(https://www.nasa.gov/wp-content/uploads/2022/12/nasa_technology1.png?resize=600,396);
+
+.pho4 {
+  background-image: url(https://www.nasa.gov/wp-content/uploads/2022/12/nasa_technology1.png?resize=600,396);
 }
-.pho1,.pho2,.pho3,.pho4{
- height: 450px;
+
+.pho1,
+.pho2,
+.pho3,
+.pho4 {
+  height: 450px;
   width: 300px;
   background-size: cover;
   background-repeat: no-repeat;
@@ -1046,108 +1117,315 @@ input {
   position: relative;
   overflow: hidden;
 }
-.pho1::before,.pho2::before,.pho3::before,.pho4::before{
+
+.pho1::before,
+.pho2::before,
+.pho3::before,
+.pho4::before {
   content: "";
   position: absolute;
   z-index: 0;
   inset: 0;
   background: rgba(0, 0, 0, 0.3);
 }
-.pho1 a,.pho2 a,.pho3 a,.pho4 a{
-   position: absolute;
+
+.pho1 a,
+.pho2 a,
+.pho3 a,
+.pho4 a {
+  position: absolute;
   inset: 0;
   z-index: 10;
 }
 
 /* container8 */
 /* ********** */
-.container8{
+.container8 {
   height: 600px;
   width: 100%;
   background-color: #0b0b0b;
   margin-top: 50px;
   color: white;
 }
-.nasalogofoot img{
+
+.nasalogofoot img {
   height: 120px;
   width: 120px;
 }
-.d1{
+
+.d1 {
   height: 70px;
-  width: 400px;}
-.d1 h3{
+  width: 400px;
+}
+
+.d1 h3 {
   margin-left: 40px;
 }
-  
-.lightx{
+
+.lightx {
   color: #c5c2c2;
-   margin-left: 40px;
-  
+  margin-left: 40px;
+
 }
-.midtx1{
-margin-left: 40px;
+
+.midtx1 {
+  margin-left: 40px;
 }
-.linktx img{
+
+.linktx img {
   height: 20px;
   width: 20px;
   margin-top: 5px;
   margin-left: 5px;
 }
-.linktx{
+
+.linktx {
   font-size: 20px;
   font-weight: 700;
   margin-left: 40px;
   margin-top: 10px;
 }
-.nasalogofoot{
+
+.nasalogofoot {
   display: flex;
 }
-.d2{
-height: 250px;
+
+.d2 {
+  height: 250px;
   width: 250px;
   color: white;
 }
-.div8content{
+
+.div8content {
   display: flex;
-  /* justify-content: space-around; */
-   /* or space-between */
   align-items: flex-start;
-  gap: 20px; 
+  gap: 20px;
 }
-.dropdown-content1 a{
+
+.dropdown-content1 a {
   color: white;
   text-decoration: none;
- margin-top: 10px;
+  margin-top: 10px;
 }
-.dropdown-content1{
+
+.dropdown-content1 {
   height: 70px;
   width: 140px;
   display: flex;
   flex-direction: column;
 }
-.dropdown-content1 a:hover{
-  
+
+.dropdown-content1 a:hover {
+
   border-bottom: 2px dotted white;
 }
-.d3 p{
+
+.d3 p {
   font-size: 18px;
   font-weight: bold;
   color: #504e4e;
 }
-.linktx a{
+
+.linktx a {
   text-decoration: none;
   color: white;
 }
-.linktx a:hover{
+
+.linktx a:hover {
   opacity: 0.6;
 }
-.d3{
+
+.d3 {
   height: 250px;
   width: 250px;
   color: white;
 }
-.d3 img{
+
+.d3 img {
   height: 30px;
   width: 30px;
 }
-imglink
+
+
+@media (max-width: 1024px) {
+
+  .nav {
+    padding: 0 15px;
+  }
+
+  .nasalogo {
+    width: auto;
+  }
+
+  .textbox {
+    width: 90%;
+    margin-left: 30px;
+  }
+
+  .bottumcontent {
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-left: 0;
+  }
+
+  .setup {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+  }
+
+  .div1 {
+    grid-column: 1 / 3;
+    width: 100%;
+  }
+
+  .div2,
+  .div3,
+  .div4 {
+    width: 100%;
+  }
+
+  .container3 {
+    flex-wrap: wrap;
+    height: auto;
+  }
+
+  .discoversection,
+  .packimg,
+  .packimg1 {
+    flex-wrap: wrap;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .dropdown,
+  .dropdown2,
+  .dropdown3,
+  input,
+  .link {
+    display: none;
+  }
+
+  .nav .hemberg img {
+    display: block;
+  }
+
+  .search-img img {
+    display: block;
+  }
+
+  /* HERO SECTION */
+  .textbox h1 {
+    font-size: 36px;
+  }
+
+  .textbox p {
+    font-size: 18px;
+  }
+
+  .redbox {
+    margin-left: 30px;
+  }
+
+  /* BOTTOM CONTENT */
+  .bottumcontent {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* GRID NEWS SECTION */
+  .setup {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .div1,
+  .div2,
+  .div3,
+  .div4 {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  /* CONTAINER 4 TEXT */
+  .bigtx {
+    font-size: 40px;
+    width: 90%;
+    margin-left: 20px;
+    margin-top: 200px;
+  }
+
+  .smalltx {
+    width: 90%;
+    margin-left: 20px;
+  }
+
+  .lasttx {
+    margin-left: 20px;
+  }
+
+  /* PHOTO SECTIONS */
+  .photo1,
+  .photo2,
+  .photo3,
+  .photo4,
+  .p1,
+  .p2,
+  .p3,
+  .p4,
+  .pho1,
+  .pho2,
+  .pho3,
+  .pho4 {
+    width: 90%;
+    height: 400px;
+    margin: 10px auto;
+  }
+
+  /* CONTAINER 6 */
+  .bigtx6 {
+    font-size: 32px;
+    width: 90%;
+  }
+
+  .midtx {
+    width: 90%;
+  }
+
+  /* FOOTER */
+  .div8content {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 20px;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  .textbox h1 {
+    font-size: 30px;
+  }
+
+  .textbox p {
+    font-size: 16px;
+  }
+
+  .bigtx {
+    font-size: 32px;
+  }
+
+  .lasttx1 {
+    font-size: 18px;
+  }
+
+  .container6 {
+    height: auto;
+    padding: 40px 0;
+  }
+}
+
+
+
